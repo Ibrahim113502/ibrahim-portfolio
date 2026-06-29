@@ -54,10 +54,9 @@ export const About: React.FC<AboutProps> = ({ about, location, email }) => {
             </li>
           </ul>
 
-          <a href="/resume.pdf" className={styles.resumeBtn} download>
-            {/* ✏️ Replace /resume.pdf with your actual résumé path */}
+          {/* <a href="/resume.pdf" className={styles.resumeBtn} download>
             Download résumé ↗
-          </a>
+          </a> */}
         </div>
 
         {/* Stats column */}
