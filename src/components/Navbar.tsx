@@ -26,7 +26,7 @@ export const Navbar: React.FC = () => {
       </a>
 
       {/* Desktop links */}
-      <ul className={styles.links} role="list">
+      <ul className={styles.links}>
         {NAV_LINKS.map((link) => (
           <li key={link.href}>
             <a href={link.href} className={styles.link}>{link.label}</a>
@@ -51,7 +51,7 @@ export const Navbar: React.FC = () => {
       {/* Mobile drawer */}
       {menuOpen && (
         <div className={styles.drawer} role="dialog" aria-modal="true">
-          <ul role="list">
+          <ul>
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <a href={link.href} className={styles.drawerLink} onClick={() => setMenuOpen(false)}>

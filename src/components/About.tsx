@@ -35,7 +35,7 @@ export const About: React.FC<AboutProps> = ({ about, location, email }) => {
         >
           <p className={styles.bio}>{about}</p>
 
-          <ul className={styles.details} role="list">
+          <ul className={styles.details}>
             <li>
               <span className={styles.detailLabel}>Location</span>
               <span className={styles.detailValue}>{location}</span>

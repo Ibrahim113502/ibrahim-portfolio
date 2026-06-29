@@ -22,7 +22,7 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
         Where I've been
       </h2>
 
-      <ol className={styles.timeline} role="list">
+      <ol className={styles.timeline}>
         {experience.map((exp, i) => (
           <li
             key={exp.company}
@@ -38,7 +38,7 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
                 </div>
                 <span className={styles.duration}>{exp.duration}</span>
               </div>
-              <ul className={styles.bullets} role="list">
+              <ul className={styles.bullets}>
                 {exp.description.map((line, j) => (
                   <li key={j} className={styles.bullet}>
                     <span className={styles.bulletAccent} aria-hidden="true">▸</span>

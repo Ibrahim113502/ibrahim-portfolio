@@ -92,7 +92,7 @@ export const Hero: React.FC<HeroProps> = ({ name, tagline, socials }) => {
           <a href="#contact"  className={styles.btnSecondary}>Get in touch</a>
         </div>
 
-        <ul className={styles.socials} role="list" style={{ animationDelay: "0.9s" }}>
+        <ul className={styles.socials} style={{ animationDelay: "0.9s" }}>
           {socials.map((s) => (
             <li key={s.platform}>
               <a

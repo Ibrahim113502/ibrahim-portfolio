@@ -75,7 +75,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index, inView
         <h3 className={styles.cardTitle}>{project.title}</h3>
         <p className={styles.cardDesc}>{project.description}</p>
 
-        <ul className={styles.techStack} role="list">
+        <ul className={styles.techStack}>
           {project.techStack.map((tech) => (
             <li key={tech} className={styles.techPill}>{tech}</li>
           ))}
@@ -102,7 +102,7 @@ export const FeaturedProject: React.FC<FeaturedProjectProps> = ({ project, inVie
       <div className={styles.featuredCard}>
         <p className={styles.featuredDesc}>{project.longDescription || project.description}</p>
       </div>
-      <ul className={styles.techStack} role="list">
+      <ul className={styles.techStack} >
         {project.techStack.map((t) => (
           <li key={t} className={styles.techPill}>{t}</li>
         ))}
@@ -182,7 +182,7 @@ export const Projects: React.FC<ProjectsProps> = ({ projects }) => {
       </div>
 
       {/* Project grid */}
-      <div className={styles.grid} role="list">
+      <div className={styles.grid}>
         {grid.map((project, i) => (
           <ProjectCard key={project.id} project={project} index={i} inView={inView} />
         ))}

@@ -82,7 +82,7 @@ export const Contact: React.FC<ContactProps> = ({ email, location }) => {
             Have a project in mind? I'm open to freelance engagements, consulting, and full-time opportunities. Drop me a message and I'll get back to you within a day.
           </p>
 
-          <ul className={styles.contactDetails} role="list">
+          <ul className={styles.contactDetails}>
             <li>
               <span className={styles.detailIcon} aria-hidden="true">✉</span>
               <a href={`mailto:${email}`} className={styles.contactLink}>{email}</a>
